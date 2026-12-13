@@ -5,7 +5,7 @@
 **Programming Language:** C#  
 **Genre:** Sports / Soccer  
 **Document Status:** Initial Design – Pre-Development
-
+Recorded showcase link - https://youtu.be/XdT0vU3S2i0
 ---
 
 # 1. Overview
@@ -13,7 +13,7 @@
 ## Game Concept
 Retro KICK is a 3D soccer game inspired by classic arcade soccer games. The player controls a soccer character on a field and attempts to score goals against an opposing team.
 
-The game will focus on simple, enjoyable soccer gameplay, including movement, ball control, passing, shooting, and defending. The ultimate vision is to create a complete soccer game with multiple teams, different stadiums, tournaments, and going against other players.
+The game will focus on simple, enjoyable soccer gameplay, including movement, ball control, passing, shooting, and defending. The ultimate version is to create a complete soccer game with player customizations, multiple teams, different stadiums, tournaments, and going against other players.
 
 ## Genre
 - Sports
@@ -56,12 +56,12 @@ The player will be able to:
 ## Game Progression
 The initial game will focus on a single playable soccer match.
 
-The ultimate version may include multiple matches, tournaments, different teams, and increasing difficulty.
+The ultimate version may include multiple matches, tournaments, different teams, and different options to choose customizations when making a player.
 
 ## Mission and Challenge Structure
 The main challenge is to score more goals than the opposing team before the match timer reaches zero.
 
-Additional challenges may include winning matches against stronger opponents and completing tournament objectives.
+Additional challenges may include winning matches against competetive opponents and completing tournament objectives.
 
 ## Puzzle Structure
 The game does not contain traditional puzzles. The main challenges involve soccer strategy, positioning, timing, and controlling the ball.
@@ -159,11 +159,14 @@ The ultimate version may include unlockable teams, stadiums, or cosmetic items.
 
 The planned screen flow is:
 
-Main Menu → Game Mode Selection → Soccer Match → Match Results
+Main Menu to Game Mode Selection to Soccer Match to Match Results
 
 ## Main Menu
 The main menu will include:
 - Play
+- customizations
+- stats
+- controls
 - Settings
 - Exit
 
@@ -326,7 +329,7 @@ Friendly teammates may assist the player by moving into position and receiving p
 In the initial version, teammates may be stationary or use basic movement.
 
 ## Support AI
-Future AI systems may control teammates and opposing players.
+Future AI systems may control teammates and opposing players during practice mode.
 
 ## Player and Collision Detection
 Unity's physics and collision systems will be used to detect interactions between players, the ball, and the environment.
@@ -339,19 +342,19 @@ The ultimate version may use pathfinding or simple AI steering to help players n
 # 15. Technical
 
 ## Target Hardware
-The game will initially target Windows PC.
+The game will initially target Windows PC or mobile device.
 
 ## Development Hardware and Software
 - Unity Game Engine.
 - C# programming language.
-- Visual Studio or Visual Studio Code.
+- Visual Studio.
 - Windows computer.
 - GitHub for project version control.
 
 ## Network Requirements
-The initial version will be a single-player offline game.
+The initial version will be a local multiplayer.
 
-Online multiplayer may be considered as a future feature but is not required for the initial project.
+Online multiplayer may be considered as a future feature.
 
 ## Game Art
 The game will use 3D models for the soccer field, players, ball, and goals.
@@ -372,6 +375,7 @@ Game art may include:
 ## Ultimate Game Vision
 The ultimate version of Retro KICK may include:
 - Multiple soccer teams.
+- Players customizations
 - Multiple stadiums.
 - Tournament mode.
 - Player animations.
@@ -392,3 +396,5 @@ The main development goals are:
 Additional features will be added if time allows.
 
 The goal is to develop a simple but playable soccer game while learning Unity's 3D development tools and C# programming.
+
+
