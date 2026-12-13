@@ -4,16 +4,22 @@
 **Game Engine:** Unity  
 **Programming Language:** C#  
 **Genre:** Sports / Soccer  
-**Document Status:** Initial Design – Pre-Development
+**Document Status:** Updated - Digital Prototype Completed
+**Original Design:** Initial Development Plan
+**Last Updated:** December 2026
 Recorded showcase link - https://youtu.be/XdT0vU3S2i0
 ---
 
 # 1. Overview
 
 ## Game Concept
-Retro KICK is a 3D soccer game inspired by classic arcade soccer games. The player controls a soccer character on a field and attempts to score goals against an opposing team.
+RetroKICK is a retro-inspired 3D soccer game developed using Unity and C#. The game allows two players to compete against each other in a local 1v1 soccer match using the same keyboard.
 
-The game will focus on simple, enjoyable soccer gameplay, including movement, ball control, passing, shooting, and defending. The ultimate version is to create a complete soccer game with player customizations, multiple teams, different stadiums, tournaments, and going against other players.
+The main objective is to score more goals than the opponent before the match timer reaches zero. Players can move around the soccer field, compete for possession of the ball, defend against their opponent, and kick the ball toward the opposing goal.
+
+The current digital prototype focuses on the core soccer experience, including player movement, sprinting, ball physics, kicking, shooting, goal detection, scoring, and match timing.
+
+Future versions may include additional teams, stadiums, tournaments, player customization, and online multiplayer.
 
 ## Genre
 - Sports
@@ -24,9 +30,9 @@ The game will focus on simple, enjoyable soccer gameplay, including movement, ba
 The game is intended for casual players and soccer fans who enjoy simple sports games. It will be designed to be easy to learn and accessible to players with different levels of gaming experience.
 
 ## Game Flow Summary
-The player starts at the main menu and selects a game mode. After selecting a match, the player enters a 3D soccer field and controls their character during the game.
+The current prototype starts directly in the soccer match. Both players control their characters using separate keyboard controls. Players compete for the ball and attempt to score against their opponent.
 
-The player attempts to score goals while preventing the opponent from scoring. When the match ends, the game displays the final score and allows the player to restart or return to the main menu.
+When a goal is scored, the scoreboard updates and the players and ball reset so the match can continue. The match timer tracks the remaining time. When the timer reaches zero, the match ends and displays the final score.
 
 ---
 
@@ -43,25 +49,34 @@ The game will aim for a colorful and simple visual design rather than realistic 
 # 3. Gameplay and Mechanics
 
 ## Gameplay
-The main gameplay involves controlling a soccer player and attempting to score goals.
+RetroKICK is a local 1v1 soccer game where two players compete to score goals against each other.
 
-The player will be able to:
-- Move around the soccer field.
-- Control and approach the soccer ball.
-- Pass the ball.
-- Shoot toward the opponent's goal.
-- Defend against the opponent.
-- Score goals.
+Players can:
 
+Move around the soccer field.
+
+Sprint to move faster.
+
+Approach and interact with the soccer ball.
+
+Kick and shoot the ball toward the opponent's goal.
+
+Defend against the opposing player.
+
+Compete for possession of the ball.
+
+Score goals and try to win before the timer ends.
+
+A separate passing action is planned but has not been implemented in the current prototype.
 ## Game Progression
-The initial game will focus on a single playable soccer match.
+The current version focuses on a single playable soccer match. Players continue competing until the match timer reaches zero.
 
-The ultimate version may include multiple matches, tournaments, different teams, and different options to choose customizations when making a player.
+Future versions may include multiple matches, tournaments, additional teams, and different difficulty levels.
 
 ## Mission and Challenge Structure
-The main challenge is to score more goals than the opposing team before the match timer reaches zero.
+The main challenge is to score more goals than the opposing player before the match timer reaches zero.
 
-Additional challenges may include winning matches against competetive opponents and completing tournament objectives.
+Players must compete for possession, position themselves strategically, defend their goal, and attempt to score.
 
 ## Puzzle Structure
 The game does not contain traditional puzzles. The main challenges involve soccer strategy, positioning, timing, and controlling the ball.
@@ -70,26 +85,44 @@ The game does not contain traditional puzzles. The main challenges involve socce
 The primary objective is to score more goals than the opponent.
 
 Secondary objectives include:
-- Maintaining possession of the ball.
-- Preventing the opponent from scoring.
-- Successfully passing and shooting.
-- Winning the match.
+
+Maintaining possession of the ball.
+
+Preventing the opponent from scoring.
+
+Using movement and sprinting effectively.
+
+Successfully kicking and shooting.
+
+Winning the match.
 
 ---
 
 # 4. Play Flow
 
-The player will follow this general flow:
+The current digital prototype follows this gameplay sequence:
 
-1. Launch the game.
-2. View the main menu.
-3. Select Play.
-4. Enter the soccer match.
-5. Move the player and control the ball.
-6. Pass and shoot to score goals.
-7. Complete the match.
-8. View the final score.
-9. Restart or return to the main menu.
+Launch the game.
+
+Enter the soccer match.
+
+Both players move around the field.
+
+Players compete for possession of the ball.
+
+Players defend and attempt to regain possession.
+
+Players kick and shoot toward the opponent's goal.
+
+When a goal is scored, the scoreboard updates.
+
+The players and ball reset so gameplay can continue.
+
+The match ends when the timer reaches zero.
+
+The final score is displayed.
+
+Future versions may include a main menu, game-mode selection, additional match options, and a dedicated results screen.
 
 ---
 
@@ -115,12 +148,9 @@ The ball will have:
 The soccer field and goals will use colliders to prevent objects from passing through them.
 
 ## Movement
-The player will control a soccer character using keyboard input.
+Players control their soccer characters using keyboard input. The game supports two players sharing the same keyboard.
 
-The character will be able to move forward, backward, left, and right across the field.
-
-The ultimate version may include sprinting, turning animations, and different movement speeds.
-
+Both characters can move forward, backward, left, and right across the soccer field. Sprinting allows players to move faster and reach the ball more quickly.
 ## Objects
 The main objects in the game will include:
 - Soccer ball.
@@ -134,14 +164,21 @@ The main objects in the game will include:
 The soccer ball will be controlled through movement and physics rather than being picked up.
 
 ## Actions
-The player will be able to perform actions such as:
-- Move.
-- Pass.
-- Shoot.
-- Sprint.
-- Defend.
+Players can perform the following actions:
 
-Actions will be triggered through keyboard or controller input.
+Move around the field.
+
+Sprint.
+
+Kick the soccer ball.
+
+Shoot toward the opponent's goal.
+
+Defend against the opposing player.
+
+Compete for possession of the ball.
+
+Passing is a planned feature but is not available as a separate action in the current prototype.
 
 ## Combat
 There is no traditional combat in the game.
@@ -157,12 +194,34 @@ The ultimate version may include unlockable teams, stadiums, or cosmetic items.
 
 # 6. Screen Flow
 
-The planned screen flow is:
+The current browser build opens directly into the soccer match scene.
 
-Main Menu to Game Mode Selection to Soccer Match to Match Results
+The match screen includes:
+
+The 3D soccer field.
+
+Two player characters.
+
+Soccer goals.
+
+The scoreboard.
+
+The match timer.
+
+When the match timer reaches zero, the game enters its game-over state and displays the final score.
+
+The original design includes additional screens that may be developed in future versions:
+
+Main Menu
+
+Game Mode Selection
+
+Match Results
+
+These screens are part of the planned game design but are not all included in the current playable prototype.
 
 ## Main Menu
-The main menu will include:
+The future version of main menu will include:
 - Play
 - customizations
 - stats
@@ -265,7 +324,7 @@ The HUD will display:
 - Opponent score.
 - Match timer.
 
-The main menu and results screen will use simple buttons and text.
+The results screen will use simple buttons and text.
 
 ## Camera
 The game will use a third-person or elevated camera that allows the player to see the soccer field and follow the action.
@@ -273,23 +332,41 @@ The game will use a third-person or elevated camera that allows the player to se
 The camera may follow the player or focus on the active gameplay area.
 
 ## Control System
-The planned keyboard controls are:
+RetroKICK uses keyboard controls to support two players on the same device.
 
-- W – Move forward.
-- S – Move backward.
-- A – Move left.
-- D – Move right.
-- Space – Shoot.
-- E – Pass.
-- Shift – Sprint.
+Player 1 Controls
 
-The controls may be adjusted during development.
+W – Move forward.
+
+A – Move left.
+
+S – Move backward.
+
+D – Move right.
+
+Space – Kick the ball.
+
+Shift – Sprint.
+
+Player 2 Controls
+
+Up Arrow – Move forward.
+
+Down Arrow – Move backward.
+
+Left Arrow – Move left.
+
+Right Arrow – Move right.
+
+Enter – Kick the ball.
+
+The controls allow both players to move around the field, compete for possession, defend, and attempt to score goals.
 
 ---
 
 # 12. Audio, Music, and Sound Effects
 
-The game may include background music inspired by retro sports games.
+The future versions may include background music inspired by retro sports games.
 
 Sound effects may include:
 - Ball kicking.
@@ -298,7 +375,7 @@ Sound effects may include:
 - Crowd cheering.
 - Match start and end sounds.
 
-The initial version may use basic sound effects before adding more detailed audio.
+The future version may use basic sound effects before adding more detailed audio.
 
 ---
 
@@ -313,15 +390,10 @@ A simple control guide may be displayed on the main menu or during the first mat
 # 14. Artificial Intelligence
 
 ## Opponent and Enemy AI
-The opposing team will eventually use AI to compete against the player.
+The current RetroKICK prototype focuses on local multiplayer rather than AI-controlled opponents. Both players are controlled by humans using the same keyboard.
 
-The AI may:
-- Move toward the ball.
-- Attempt to intercept passes.
-- Defend its goal.
-- Shoot when near the player's goal.
+Future versions may introduce AI opponents that can move toward the ball, defend their goals, intercept passes, and attempt to score in practice mode.
 
-The initial version may use simple movement or a basic opponent before implementing advanced AI.
 
 ## Non-Combat and Friendly Characters
 Friendly teammates may assist the player by moving into position and receiving passes.
@@ -352,9 +424,11 @@ The game will initially target Windows PC or mobile device.
 - GitHub for project version control.
 
 ## Network Requirements
-The initial version will be a local multiplayer.
+The current prototype supports local multiplayer on one device. Two players share the same keyboard to compete in a 1v1 soccer match.
 
-Online multiplayer may be considered as a future feature.
+Online multiplayer has not been implemented and may be considered as a future feature.
+
+The game was developed in Unity and built for WebGL, allowing players to access the playable prototype through a web browser.
 
 ## Game Art
 The game will use 3D models for the soccer field, players, ball, and goals.
@@ -372,6 +446,34 @@ Game art may include:
 
 # 16. Development Scope
 
+The current RetroKICK prototype includes the core features needed for a playable 1v1 soccer experience.
+
+Completed features include:
+
+A 3D soccer field with goals, nets, and field markings.
+
+Two controllable player characters.
+
+Local multiplayer using one keyboard.
+
+Player movement and sprinting.
+
+Soccer ball physics and collision detection.
+
+Kicking and shooting mechanics.
+
+Defensive interactions.
+
+Goal detection and scoring.
+
+A scoreboard.
+
+A match timer.
+
+Automatic player and ball resets after goals.
+
+A game-over state when the timer reaches zero.
+
 ## Ultimate Game Vision
 The ultimate version of Retro KICK may include:
 - Multiple soccer teams.
@@ -380,6 +482,7 @@ The ultimate version of Retro KICK may include:
 - Tournament mode.
 - Player animations.
 - Sound effects and music.
+- Main menu listing the additional options
 
 ## Initial Development Plan
 The initial version will focus on creating a playable 3D soccer game in Unity.
@@ -393,7 +496,8 @@ The main development goals are:
 - Add goals and scoring.
 - Create a basic match timer and scoreboard.
 
-Additional features will be added if time allows.
+Future improvements may include online multiplayer, additional teams and stadiums, player customization, tournament modes, practice mode with AI opponents, improved ball control, additional animations, and more detailed visual and audio effects.
+
 
 The goal is to develop a simple but playable soccer game while learning Unity's 3D development tools and C# programming.
 
